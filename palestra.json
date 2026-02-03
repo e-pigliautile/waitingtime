@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "nome": "Green Theory",
+  "indirizzo": "Viale Ernia 1",
+  "citta": "Magione",
+  "utenti": [
+    {
+      "id": 1,
+      "nome": "Mario",
+      "cognome": "Rossi",
+      "email": "mario@email.it",
+      "abbonamentoAttivo": true
+    },
+    {
+      "id": 2,
+      "nome": "Luisa",
+      "cognome": "Bianchi",
+      "email": "luisa@email.it",
+      "abbonamentoAttivo": true
+    }
+  ]
+}
